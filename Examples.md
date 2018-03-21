@@ -1,6 +1,7 @@
 ## Index
 * [Greeter](#greeter)
 * [Events](#event)
+* [Payable](#payable)
 ### Greeter
 ![greeter execution interface](https://user-images.githubusercontent.com/13261372/37712113-e30b6746-2d38-11e8-80cc-c5ec2a946727.png)
 
@@ -37,5 +38,28 @@ contract Eventc {
   function event_testing() public {
     emit Top('Hello');
   }
+}
+```
+### Payable
+![payable](https://user-images.githubusercontent.com/13261372/37715551-4a5f38b0-2d42-11e8-8b31-c1ad13ac7972.png)
+```
+pragma solidity ^0.4.19;
+
+contract Payable {
+    mapping(address => uint256) public vault;
+    event Deposit(
+        address indexed _from,
+        uint _value
+    );
+
+    function deposit() public payable {
+        // Events are emitted using `emit`, followed by
+        // the name of the event and the arguments
+        // (if any) in parentheses. Any such invocation
+        // (even deeply nested) can be detected from
+        // the JavaScript API by filtering for `Deposit`.
+        vault[msg.sender] = msg.value;
+        emit Deposit(msg.sender, msg.value);
+    }
 }
 ```
