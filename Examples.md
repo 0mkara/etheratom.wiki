@@ -2,6 +2,7 @@
 * [Greeter](#greeter)
 * [Events](#event)
 * [Payable](#payable)
+* [OpenZeppelin MintableToken](#mintabletoken)
 ### Greeter
 ![greeter execution interface](https://user-images.githubusercontent.com/13261372/37712113-e30b6746-2d38-11e8-80cc-c5ec2a946727.png)
 
@@ -61,5 +62,19 @@ contract Payable {
         vault[msg.sender] = msg.value;
         emit Deposit(msg.sender, msg.value);
     }
+}
+```
+
+### MintableToken
+![screenshot from 2018-03-21 20-20-37](https://user-images.githubusercontent.com/13261372/37716847-7b187234-2d45-11e8-8cea-5af8ec38457d.png)
+```
+pragma solidity ^0.4.19;
+
+import 'https://github.com/OpenZeppelin/zeppelin-solidity/contracts/token/ERC20/MintableToken.sol';
+
+contract GustavoCoin is MintableToken {
+    string public name = "GUSTAVO COIN";
+    string public symbol = "GUS";
+    uint8 public decimals = 18;
 }
 ```
