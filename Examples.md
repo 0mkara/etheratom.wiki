@@ -5,7 +5,7 @@
 * [OpenZeppelin MintableToken](#mintabletoken)
 * [CryptoKitties](#cryptokitties)
 ### Greeter
-![greeter execution interface](https://user-images.githubusercontent.com/13261372/37712113-e30b6746-2d38-11e8-80cc-c5ec2a946727.png)
+![greeter execution interface](https://user-images.githubusercontent.com/13261372/42047255-6c5c4a42-7b1d-11e8-9fc3-7184191a2449.png)
 
 ```
 /* Hello world contract */
