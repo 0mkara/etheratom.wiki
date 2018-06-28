@@ -45,6 +45,11 @@ contract Eventc {
 ```
 ![event](https://user-images.githubusercontent.com/13261372/42047882-34232dd8-7b1f-11e8-8d3b-d563fb270e52.png)
 ![event_notification](https://user-images.githubusercontent.com/13261372/42047884-34a47a1e-7b1f-11e8-8f77-fbe88ce5c341.png)
+![event_details](https://user-images.githubusercontent.com/13261372/42048375-b4b01ab4-7b20-11e8-80e3-f8f802607f62.png)
+
+***
+
+
 ### Payable
 ![payable](https://user-images.githubusercontent.com/13261372/37715551-4a5f38b0-2d42-11e8-8b31-c1ad13ac7972.png)
 ```
