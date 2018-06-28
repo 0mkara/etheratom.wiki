@@ -5,8 +5,6 @@
 * [OpenZeppelin MintableToken](#mintabletoken)
 * [CryptoKitties](#cryptokitties)
 ### Greeter
-![greeter execution interface](https://user-images.githubusercontent.com/13261372/42047255-6c5c4a42-7b1d-11e8-9fc3-7184191a2449.png)
-
 ```
 /* Hello world contract */
 pragma solidity ^0.4.18;
@@ -27,9 +25,12 @@ contract Greeter is Mortal {
     }
 }
 ```
+![greeter execution interface](https://user-images.githubusercontent.com/13261372/42047255-6c5c4a42-7b1d-11e8-9fc3-7184191a2449.png)
+
+***
+
 
 ### Event
-![event](https://user-images.githubusercontent.com/13261372/37713329-98ac2ee8-2d3c-11e8-83e2-7542aeb54a49.png)
 ```
 pragma solidity ^0.4.19;
 
@@ -42,6 +43,8 @@ contract Eventc {
   }
 }
 ```
+![event](https://user-images.githubusercontent.com/13261372/42047882-34232dd8-7b1f-11e8-8d3b-d563fb270e52.png)
+![event_notification](https://user-images.githubusercontent.com/13261372/42047884-34a47a1e-7b1f-11e8-8f77-fbe88ce5c341.png)
 ### Payable
 ![payable](https://user-images.githubusercontent.com/13261372/37715551-4a5f38b0-2d42-11e8-8b31-c1ad13ac7972.png)
 ```
