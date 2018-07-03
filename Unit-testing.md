@@ -67,3 +67,5 @@ contract Storage2Test {
 
 }
 ```
+##### Step 3: Save and click Run tests button to run unit tests written on `simple_storage_test.sol`
+![Unit testing screenshot](https://user-images.githubusercontent.com/13261372/42247043-9fd7d6c0-7f3c-11e8-93ca-0f5ed7fd2e5f.png)
