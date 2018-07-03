@@ -3,3 +3,4 @@ This is Wiki for Etheratom. Etheratom is an atom editor plugin to compile, deplo
 
 * [Installation instructions](https://github.com/0mkara/etheratom/wiki/Installation)
 * [Examples](https://github.com/0mkara/etheratom/wiki/Examples)
+* [Unit tests](https://github.com/0mkara/etheratom/wiki/Unit-testing)
