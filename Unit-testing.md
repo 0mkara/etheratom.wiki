@@ -1,5 +1,5 @@
 # Unit testing solidity smart contracts with remix-tests
-##### Step 1: Create a smart contract `simple_storage.sol`
+##### Step 1: Create a solidity file `simple_storage.sol`
 ```
 pragma solidity ^0.4.7;
 contract SimpleStorage {
@@ -19,7 +19,7 @@ contract SimpleStorage {
 
 }
 ```
-##### Step 2: Create another smart contract to write unit tests for `simple_storage.sol` and name it `simple_storage_test.sol`
+##### Step 2: Create another solidity file and name it `simple_storage_test.sol`
 
 ```
 pragma solidity ^0.4.24;
@@ -67,5 +67,5 @@ contract Storage2Test {
 
 }
 ```
-##### Step 3: Save and click Run tests button to run unit tests written on `simple_storage_test.sol`
+##### Step 3: Save and click `Run tests` button to run unit tests written on `simple_storage_test.sol`
 ![Unit testing screenshot](https://user-images.githubusercontent.com/13261372/42247043-9fd7d6c0-7f3c-11e8-93ca-0f5ed7fd2e5f.png)
