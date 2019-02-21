@@ -74,18 +74,19 @@ contract Payable {
 }
 ```
 
-### MintableToken
+### ERC20 Mintable Token
 ![screenshot from 2018-03-21 20-20-37](https://user-images.githubusercontent.com/13261372/37716847-7b187234-2d45-11e8-8cea-5af8ec38457d.png)
 ```
-pragma solidity ^0.4.19;
+pragma solidity ^0.5.0;
 
-import 'https://github.com/OpenZeppelin/zeppelin-solidity/contracts/token/ERC20/MintableToken.sol';
+import 'https://github.com/OpenZeppelin/zeppelin-solidity/contracts/token/ERC20/ERC20Mintable.sol';
 
-contract GustavoCoin is MintableToken {
+contract GustavoCoin is ERC20Mintable {
     string public name = "GUSTAVO COIN";
     string public symbol = "GUS";
     uint8 public decimals = 18;
 }
+
 ```
 
 ### CryptoKitties
